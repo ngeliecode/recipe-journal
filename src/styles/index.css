@@ -18,6 +18,11 @@ a {
   text-decoration: none;
 }
 
+ul,
+ol {
+  list-style: none;
+}
+
 /* Variables */
 :root {
   --font-mono: 'Roboto Mono', monospace;
@@ -40,7 +45,7 @@ a {
 body {
   min-height: 100vh;
   font-family: var(--font-serif);
-  background-color: var(--color-raspberry);
+  background-color: var(--color-cream);
   color: var(--color-espresso);
 }
 

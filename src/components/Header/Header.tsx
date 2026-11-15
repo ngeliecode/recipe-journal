@@ -1,10 +1,14 @@
-import { Link } from 'react-router'
+import { Link, useLocation } from 'react-router'
 import NavLinks from '../NavLinks'
 import './Header.css'
 
 const Header = () => {
+  const location = useLocation()
+
   return (
-    <header>
+    <header
+      className={location.pathname === '/recipes' ? 'recipes-header' : ''}
+    >
       <Link to="/" className="logo" aria-label="Go to homepage">
         Recipe Journal
       </Link>

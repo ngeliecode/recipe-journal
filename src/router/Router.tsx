@@ -4,7 +4,7 @@ import AddRecipe from '../pages/AddRecipe'
 import Home from '../pages/Home/Home'
 import NotFound from '../pages/NotFound'
 import Recipe from '../pages/Recipe'
-import Recipes from '../pages/Recipes'
+import Recipes from '../pages/Recipes/Recipes'
 
 const Router = () => (
   <Routes>
