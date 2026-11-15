@@ -44,6 +44,16 @@ body {
   color: var(--color-espresso);
 }
 
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+}
+
 h1,
 h2,
 h3,
