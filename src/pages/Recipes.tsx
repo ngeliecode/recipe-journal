@@ -32,7 +32,11 @@ const Recipes = () => {
         {filters.map((filter) => (
           <button
             key={filter}
-            className={activeFilter === filter ? 'active' : ''}
+            className={
+              activeFilter === filter
+                ? 'button-tertiary active'
+                : 'button-tertiary'
+            }
             onClick={() => setActiveFilter(filter)}
           >
             {filter}

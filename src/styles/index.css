@@ -53,15 +53,6 @@ h6 {
   font-family: var(--font-serif);
 }
 
-button {
-  font-family: var(--font-sans);
-  font-size: 1rem;
-  font-weight: 700;
-  color: inherit;
-  border: none;
-  cursor: pointer;
-}
-
 input,
 textarea,
 select {
@@ -87,4 +78,57 @@ img {
 :focus-visible {
   border: 1px solid black;
   outline: none;
+}
+
+/* Global button styles */
+button,
+.button-primary,
+.button-secondary,
+.button-tertiary {
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  font-weight: 700;
+  color: inherit;
+  border: none;
+  cursor: pointer;
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease;
+}
+
+/* Shared button styles */
+.button-primary,
+.button-secondary {
+  border-radius: 999px;
+  padding: 0.75rem 1.5rem;
+}
+
+/* Button variants */
+.button-primary {
+  background-color: var(--color-buttercup);
+}
+
+.button-primary:hover {
+  background-color: var(--color-blue-sea);
+  color: var(--color-pure-white);
+}
+
+.button-secondary {
+  background-color: var(--color-cream);
+}
+
+.button-secondary:hover {
+  background-color: var(--color-buttercup);
+}
+
+.button-tertiary {
+  border-radius: 10px;
+  padding: 0.5rem 1rem;
+  background-color: var(--color-pure-white);
+}
+
+.button-tertiary:hover,
+.button-tertiary.active {
+  background-color: var(--color-espresso);
+  color: var(--color-pure-white);
 }
