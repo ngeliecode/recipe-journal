@@ -1,6 +1,5 @@
 import { useState } from 'react'
 import { useParams, useNavigate } from 'react-router'
-import StatusSelector from '../components/StatusSelector'
 import RecipeActions from '../components/RecipeActions'
 import {
   useRecipe,
@@ -78,14 +77,6 @@ const Recipe = () => {
       <button onClick={handleUpdate} disabled={updating}>
         Update recipe
       </button>
-
-      <StatusSelector
-        status={recipe.status}
-        onChange={(status) => {
-          if (!id) return
-          updateRecipe(id, { status })
-        }}
-      />
 
       <RecipeActions
         category={recipe.category}

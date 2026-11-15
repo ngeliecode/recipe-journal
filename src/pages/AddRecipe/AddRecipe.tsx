@@ -1,6 +1,7 @@
 import { useNavigate } from 'react-router'
-import { useAddRecipe } from '../hooks/useRecipes'
-import RecipeForm from '../components/RecipeForm'
+import { useAddRecipe } from '../../hooks/useRecipes'
+import RecipeForm from '../../components/RecipeForm/RecipeForm'
+import './AddRecipe.css'
 
 const AddRecipe = () => {
   const { addRecipe, loading, error } = useAddRecipe()
@@ -20,14 +21,14 @@ const AddRecipe = () => {
   }
 
   return (
-    <>
+    <section className="add-recipe">
       <h1>Add recipe</h1>
 
       <RecipeForm onSubmit={handleSubmit} loading={loading} />
 
       {loading && <p>Saving recipe...</p>}
       {error && <p>{error}</p>}
-    </>
+    </section>
   )
 }
 

@@ -1,0 +1,25 @@
+.recipe-form {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.status-options {
+  display: flex;
+  gap: 2rem;
+}
+
+.status-options label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.status-options input[type='radio'] {
+  accent-color: var(--color-raspberry);
+}

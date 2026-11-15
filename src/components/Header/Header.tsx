@@ -5,10 +5,11 @@ import './Header.css'
 const Header = () => {
   const location = useLocation()
 
+  const isLightPage =
+    location.pathname === '/recipes' || location.pathname === '/recipes/add'
+
   return (
-    <header
-      className={location.pathname === '/recipes' ? 'recipes-header' : ''}
-    >
+    <header className={isLightPage ? 'light-header' : ''}>
       <Link to="/" className="logo" aria-label="Go to homepage">
         Recipe Journal
       </Link>

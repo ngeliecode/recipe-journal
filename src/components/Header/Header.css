@@ -11,13 +11,17 @@ header {
   background: transparent;
 }
 
-header.recipes-header {
+header.light-header {
   background-color: var(--color-cream);
   color: var(--color-espresso);
   border-bottom: 1px solid var(--color-ash);
 }
 
-header.recipes-header .menu-toggle {
+header.light-header .logo {
+  color: var(--color-espresso);
+}
+
+header.light-header .menu-toggle {
   color: var(--color-espresso);
 }
 
