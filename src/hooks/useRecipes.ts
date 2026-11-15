@@ -16,6 +16,7 @@ export const useRecipes = () => {
         }
 
         const data: Recipe[] = await response.json()
+        console.log(data)
         setRecipes(data)
       } catch (error) {
         console.error(error)

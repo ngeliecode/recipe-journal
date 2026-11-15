@@ -15,7 +15,9 @@ const RecipeActions = ({
         onClick={() =>
           onCategoryChange(category === 'Favorite' ? '' : 'Favorite')
         }
-        className={category === 'Favorite' ? 'active' : ''}
+        className={
+          category === 'Favorite' ? 'button-primary active' : 'button-primary'
+        }
       >
         Favorite
       </button>
@@ -24,12 +26,16 @@ const RecipeActions = ({
         onClick={() =>
           onCategoryChange(category === 'Archived' ? '' : 'Archived')
         }
-        className={category === 'Archived' ? 'active' : ''}
+        className={
+          category === 'Archived' ? 'button-primary active' : 'button-secondary'
+        }
       >
         Archived
       </button>
 
-      <button onClick={onDelete}>Delete</button>
+      <button className="button-primary" onClick={onDelete}>
+        Delete
+      </button>
     </div>
   )
 }

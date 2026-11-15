@@ -5,8 +5,7 @@ import './Header.css'
 const Header = () => {
   const location = useLocation()
 
-  const isLightPage =
-    location.pathname === '/recipes' || location.pathname === '/recipes/add'
+  const isLightPage = location.pathname.startsWith('/recipes')
 
   return (
     <header className={isLightPage ? 'light-header' : ''}>

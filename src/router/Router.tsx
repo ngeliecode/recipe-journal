@@ -3,7 +3,7 @@ import AppLayout from '../layouts/AppLayout'
 import AddRecipe from '../pages/AddRecipe/AddRecipe'
 import Home from '../pages/Home/Home'
 import NotFound from '../pages/NotFound'
-import Recipe from '../pages/Recipe'
+import Recipe from '../pages/Recipe/Recipe'
 import Recipes from '../pages/Recipes/Recipes'
 
 const Router = () => (
