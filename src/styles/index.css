@@ -40,7 +40,7 @@ a {
 body {
   min-height: 100vh;
   font-family: var(--font-serif);
-  background: var(--color-cream);
+  background-color: var(--color-raspberry);
   color: var(--color-espresso);
 }
 
@@ -80,6 +80,11 @@ img {
   outline: none;
 }
 
+/* Global link styles */
+a {
+  transition: color 0.3s ease;
+}
+
 /* Global button styles */
 button,
 .button-primary,
@@ -100,7 +105,14 @@ button,
 .button-primary,
 .button-secondary {
   border-radius: 999px;
-  padding: 0.75rem 1.5rem;
+  padding: 1rem 1rem;
+  width: 14rem;
+}
+
+.button-primary:hover,
+.button-secondary:hover {
+  background-color: var(--color-blue-sea);
+  color: var(--color-pure-white);
 }
 
 /* Button variants */
@@ -108,17 +120,8 @@ button,
   background-color: var(--color-buttercup);
 }
 
-.button-primary:hover {
-  background-color: var(--color-blue-sea);
-  color: var(--color-pure-white);
-}
-
 .button-secondary {
   background-color: var(--color-cream);
-}
-
-.button-secondary:hover {
-  background-color: var(--color-buttercup);
 }
 
 .button-tertiary {
