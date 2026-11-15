@@ -1,11 +1,14 @@
 header {
   height: 60px;
+  position: relative;
+  z-index: 1;
   display: grid;
   grid-template-columns: 1fr auto 1fr;
   align-items: center;
   padding-inline: 0.5rem;
   border-bottom: 1px solid var(--color-cream);
   color: var(--color-cream);
+  background: transparent;
 }
 
 .logo {

@@ -1,5 +1,6 @@
 import { Link } from 'react-router'
 import NavLinks from '../NavLinks'
+import './Header.css'
 
 const Header = () => {
   return (

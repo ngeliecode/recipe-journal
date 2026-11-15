@@ -50,7 +50,7 @@ h3,
 h4,
 h5,
 h6 {
-  font-family: var(--font-serif);
+  font-family: var(--font-fluid);
 }
 
 input,
@@ -104,9 +104,11 @@ button,
 /* Shared button styles */
 .button-primary,
 .button-secondary {
+  display: inline-block;
   border-radius: 999px;
-  padding: 1rem 1rem;
-  width: 14rem;
+  padding: 1rem 1.5rem;
+  width: 220px;
+  text-align: center;
 }
 
 .button-primary:hover,
